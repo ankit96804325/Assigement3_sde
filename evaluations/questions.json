@@ -1,0 +1,210 @@
+[
+  {
+    "question": "What is the Defect Liability Period for flexible pavement works?",
+    "expected_document": "Contract_Conditions_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "36 months from COD",
+    "category": "contract"
+  },
+  {
+    "question": "What does Clause 1.1 say about the Engineer?",
+    "expected_document": "Contract_Conditions_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "Project Director appointed by the Employer",
+    "category": "clause"
+  },
+  {
+    "question": "What is the minimum interim payment certificate value under Clause 13.3?",
+    "expected_document": "Contract_Conditions_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "INR 50 Lakhs",
+    "category": "clause"
+  },
+  {
+    "question": "What percentage of Performance Bank Guarantee is required under Clause 14.1?",
+    "expected_document": "Contract_Conditions_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "5% of the Accepted Contract Amount",
+    "category": "clause"
+  },
+  {
+    "question": "Within how many days must the Performance Bank Guarantee be submitted?",
+    "expected_document": "Contract_Conditions_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "28 days of receiving the Letter of Acceptance",
+    "category": "contract"
+  },
+  {
+    "question": "What is the minimum laying temperature of DBM mix at site under Clause 5.4.2?",
+    "expected_document": "Technical_Specifications_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "135 degrees Celsius",
+    "category": "spec"
+  },
+  {
+    "question": "What grading is required for Granular Sub-Base (GSB) material?",
+    "expected_document": "Technical_Specifications_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "Grading I or II",
+    "category": "spec"
+  },
+  {
+    "question": "What is the required layer thickness for WMM in the Technical Specifications table?",
+    "expected_document": "Technical_Specifications_Demo.pdf",
+    "expected_page": 3,
+    "expected_package": "ALL",
+    "expected_passage": "250 mm",
+    "category": "table"
+  },
+  {
+    "question": "What is the testing frequency for DBM in the Technical Specifications table?",
+    "expected_document": "Technical_Specifications_Demo.pdf",
+    "expected_page": 3,
+    "expected_package": "ALL",
+    "expected_passage": "1 per 700 tonnes",
+    "category": "table"
+  },
+  {
+    "question": "What is the minimum compaction for Subgrade in the Technical Specifications table?",
+    "expected_document": "Technical_Specifications_Demo.pdf",
+    "expected_page": 3,
+    "expected_package": "ALL",
+    "expected_passage": "97% MDD",
+    "category": "table"
+  },
+  {
+    "question": "What is the layer thickness for BC (Bituminous Concrete) in the table?",
+    "expected_document": "Technical_Specifications_Demo.pdf",
+    "expected_page": 3,
+    "expected_package": "ALL",
+    "expected_passage": "40 mm",
+    "category": "table"
+  },
+  {
+    "question": "What is the minimum Marshall Stability for DBM Grade I in the Quality Manual?",
+    "expected_document": "Quality_Manual_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "9.0 kN",
+    "category": "table"
+  },
+  {
+    "question": "What is the air voids percentage range for BC Grade I in the Quality Manual?",
+    "expected_document": "Quality_Manual_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "3.0 - 5.0%",
+    "category": "table"
+  },
+  {
+    "question": "What is the minimum bitumen content for BC Grade II?",
+    "expected_document": "Quality_Manual_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "5.4% min",
+    "category": "table"
+  },
+  {
+    "question": "What is the latest amended testing frequency for GSB layer under Clause 4.12.3?",
+    "expected_document": "Circular_01_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "1 test per 500 sqm",
+    "category": "amendment"
+  },
+  {
+    "question": "When does Circular 01 amending Clause 4.12.3 take effect?",
+    "expected_document": "Circular_01_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "1 September 2026",
+    "category": "amendment"
+  },
+  {
+    "question": "What is the amended timeline for issuing Interim Payment Certificates under Circular 02?",
+    "expected_document": "Circular_02_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "21 days",
+    "category": "amendment"
+  },
+  {
+    "question": "When does Circular 02 amending Clause 13.3 take effect?",
+    "expected_document": "Circular_02_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "15 October 2026",
+    "category": "amendment"
+  },
+  {
+    "question": "What concrete grade is scheduled for Box Culvert at Km 14+200 in Package 1?",
+    "expected_document": "Package1_Meeting_Minutes_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "Package 1",
+    "expected_passage": "M30 grade concrete",
+    "category": "package"
+  },
+  {
+    "question": "How many days of curing is required for the Package 1 Box Culvert?",
+    "expected_document": "Package1_Meeting_Minutes_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "Package 1",
+    "expected_passage": "14 days",
+    "category": "package"
+  },
+  {
+    "question": "What pile diameter is required for Kumbharwadi Bridge Pier P4 in Package 2?",
+    "expected_document": "Package2_Restricted_Minutes_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "Package 2",
+    "expected_passage": "1200 mm diameter",
+    "category": "security"
+  },
+  {
+    "question": "What is the minimum dry film thickness for thermoplastic road markings under Clause 8.1.1?",
+    "expected_document": "Numbered_Clauses_Addendum_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "2.5 mm",
+    "category": "clause"
+  },
+  {
+    "question": "What is the minimum zinc coating for W-beam steel crash barriers under Clause 8.2.1?",
+    "expected_document": "Numbered_Clauses_Addendum_Demo.pdf",
+    "expected_page": 1,
+    "expected_package": "ALL",
+    "expected_passage": "550 grams per square meter",
+    "category": "clause"
+  },
+  {
+    "question": "At what spacing are solar road studs installed under Clause 8.4.1?",
+    "expected_document": "Numbered_Clauses_Addendum_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "15-meter intervals",
+    "category": "clause"
+  },
+  {
+    "question": "What is the minimum cement content for M35 grade concrete in the Engineering Tables Compendium?",
+    "expected_document": "Engineering_Tables_Compendium_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "380",
+    "category": "table"
+  },
+  {
+    "question": "What is the maximum water-cement ratio for M40 grade concrete?",
+    "expected_document": "Engineering_Tables_Compendium_Demo.pdf",
+    "expected_page": 2,
+    "expected_package": "ALL",
+    "expected_passage": "0.40",
+    "category": "table"
+  }
+]

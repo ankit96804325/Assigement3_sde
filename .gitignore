@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/playwright-report/
+frontend/test-results/
+
+# Local Secrets & Environment
+.env
+*.local
+
+# Generated Local Storage, Databases, Logs, Embeddings
+storage/
+!storage/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
